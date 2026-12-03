@@ -1,0 +1,21 @@
+# Environment
+.venv/
+.env
+__pycache__/
+*.py[cod]
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# WhatsApp session and QR
+whatsapp_session.db
+whatsapp_qr.png
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
